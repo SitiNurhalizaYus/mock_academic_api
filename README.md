@@ -1,3 +1,26 @@
+# Mock Academic API (SIAKAD)
+
+Project ini adalah **mock API sistem akademik kampus** yang digunakan untuk
+mensimulasikan integrasi antara Sistem Perpustakaan Digital dengan
+Sistem Akademik (SIAKAD).
+
+API ini tidak dibuat sebagai sistem akademik penuh, tetapi sebagai
+sumber data mahasiswa yang bisa diakses oleh sistem lain melalui HTTP.
+
+---
+
+## Tujuan Project
+
+Mock Academic API dibuat untuk:
+- Mensimulasikan sistem akademik kampus
+- Menyediakan data mahasiswa melalui REST API
+- Digunakan oleh Sistem Perpustakaan Digital untuk proses peminjaman buku
+
+Dengan adanya API ini, sistem perpustakaan tidak lagi berdiri sendiri,
+tetapi terhubung dengan sistem lain, seperti pada sistem kampus sungguhan.
+
+---
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
